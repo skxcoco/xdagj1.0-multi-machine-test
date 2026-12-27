@@ -3,7 +3,6 @@
 This repository collects the test report, logs, configurations, harness and raw evidence for the
 three-machine validation of **XDAGJ v1.0.0 with XRC smart contracts**.
 
-- **Report:** [English](XRC_MultiMachine_Test_Report_v1.0.0.md)
 - **Distribution package:** [`xdagj-1.0.0-distribution.zip`](https://github.com/skxcoco/xdagj1.0-multi-machine-test/releases/download/v1.0.0/xdagj-1.0.0-distribution.zip) (release asset)
 - **Tested commit:** `c5a7587227dd1bd96670e7da7d95b36bd020d5a2` (branch `fix/xrc-multinode-recovery`)
 
