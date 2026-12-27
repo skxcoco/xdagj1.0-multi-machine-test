@@ -4,7 +4,7 @@ This repository collects the test report, logs, configurations, harness and raw 
 three-machine validation of **XDAGJ v1.0.0 with XRC smart contracts**.
 
 - **Report:** [English](XRC_MultiMachine_Test_Report_v1.0.0.md)
-- **Distribution package:** `xdagj-1.0.0-distribution.zip` (release asset)
+- **Distribution package:** [`xdagj-1.0.0-distribution.zip`](https://github.com/skxcoco/xdagj1.0-multi-machine-test/releases/download/v1.0.0/xdagj-1.0.0-distribution.zip) (release asset)
 - **Tested commit:** `c5a7587227dd1bd96670e7da7d95b36bd020d5a2` (branch `fix/xrc-multinode-recovery`)
 
 ## At a glance
@@ -66,7 +66,7 @@ The distribution package is provided as a release asset:
 
 | Artifact | SHA-256 |
 |---|---|
-| `xdagj-1.0.0-distribution.zip` | `0e91af0224574641728ce75653b424458da59fa036d67891b907bc1987b6f421` |
+| [`xdagj-1.0.0-distribution.zip`](https://github.com/skxcoco/xdagj1.0-multi-machine-test/releases/download/v1.0.0/xdagj-1.0.0-distribution.zip) | `0e91af0224574641728ce75653b424458da59fa036d67891b907bc1987b6f421` |
 
 The package contains the executable jar built from the tested commit and used in the three-node run. The
 SHA-256 value is also recorded in [`checksums/release-artifacts.sha256`](checksums/release-artifacts.sha256);
@@ -82,4 +82,3 @@ mvn -o test
 ```
 
 [report](XRC_MultiMachine_Test_Report_v1.0.0.md#9-reproduction-notes)
-
