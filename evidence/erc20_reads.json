@@ -1,0 +1,132 @@
+{
+ "heights": {
+  "node1": 112,
+  "node2": 112,
+  "node3": 112
+ },
+ "phase": "erc20_reads",
+ "receipts": {
+  "0x000000000000000066d588660365277914b0d74d4e1801245bb2527f394c0c45": {
+   "blockHash": "0x000000000000000073b8566ea49dfed024b4a8a7026b03de83ceeb3c2379ebe4",
+   "contract": "0xeddee88ba71939d182b11fed496134e49b3cb4fc",
+   "contractAddress": "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+   "error": "",
+   "feeBurnedNative": 5524900,
+   "feePaidNative": 55249000,
+   "found": true,
+   "gasPrice": 1000,
+   "gasUsed": 55249,
+   "logs": [],
+   "mainHeight": 112,
+   "minerFeeNative": 49724100,
+   "op": "CALL",
+   "returnData": "0x00000000000000000000000000000000000000000052b7d2dcc80cd2e4000000",
+   "sender": "0xa1b974d88a2994c62603a946b135a67ce24aef53",
+   "success": true,
+   "txHash": "0x000000000000000066d588660365277914b0d74d4e1801245bb2527f394c0c45",
+   "valueNative": 0
+  },
+  "0x0000000000000000c31b8b68834121b9f88a7e64a1f5b85382c8cc08b7787c2e": {
+   "blockHash": "0x000000000000000073b8566ea49dfed024b4a8a7026b03de83ceeb3c2379ebe4",
+   "contract": "0xeddee88ba71939d182b11fed496134e49b3cb4fc",
+   "contractAddress": "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+   "error": "",
+   "feeBurnedNative": 5388900,
+   "feePaidNative": 53889000,
+   "found": true,
+   "gasPrice": 1000,
+   "gasUsed": 53889,
+   "logs": [],
+   "mainHeight": 112,
+   "minerFeeNative": 48500100,
+   "op": "CALL",
+   "returnData": "0x00000000000000000000000000000000000000000052b7d2dcc80cd2e4000000",
+   "sender": "0xd249b0cb1c46c77f8cf14ad780c6c723e1cfa6bd",
+   "success": true,
+   "txHash": "0x0000000000000000c31b8b68834121b9f88a7e64a1f5b85382c8cc08b7787c2e",
+   "valueNative": 0
+  },
+  "0x0000000000000000f21733ade7a391c3b4e93ef042a3a30417e6beedd2d40661": {
+   "blockHash": "0x000000000000000073b8566ea49dfed024b4a8a7026b03de83ceeb3c2379ebe4",
+   "contract": "0xeddee88ba71939d182b11fed496134e49b3cb4fc",
+   "contractAddress": "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+   "error": "",
+   "feeBurnedNative": 5524900,
+   "feePaidNative": 55249000,
+   "found": true,
+   "gasPrice": 1000,
+   "gasUsed": 55249,
+   "logs": [],
+   "mainHeight": 112,
+   "minerFeeNative": 49724100,
+   "op": "CALL",
+   "returnData": "0x00000000000000000000000000000000000000000052b7d2dcc80cd2e4000000",
+   "sender": "0xa4cafaeedd278d2053f09cdc75159f3aca35eb11",
+   "success": true,
+   "txHash": "0x0000000000000000f21733ade7a391c3b4e93ef042a3a30417e6beedd2d40661",
+   "valueNative": 0
+  }
+ },
+ "results": [
+  {
+   "label": "erc20-balanceOf-holder-node1",
+   "node": "node1",
+   "ok": true,
+   "rpc": {
+    "code": 0,
+    "errMsg": null,
+    "resInfo": [
+     "RQxMOX9SslskARhOTdewFHknZQNmiNVm",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x000000000000000066d588660365277914b0d74d4e1801245bb2527f394c0c45"
+    ],
+    "result": [
+     "RQxMOX9SslskARhOTdewFHknZQNmiNVm",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x000000000000000066d588660365277914b0d74d4e1801245bb2527f394c0c45"
+    ]
+   },
+   "txHash": "0x000000000000000066d588660365277914b0d74d4e1801245bb2527f394c0c45"
+  },
+  {
+   "label": "erc20-totalSupply-node3",
+   "node": "node3",
+   "ok": true,
+   "rpc": {
+    "code": 0,
+    "errMsg": null,
+    "resInfo": [
+     "Lnx4twjMyIJTuPWhZH6K+LkhQYNoixvD",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x0000000000000000c31b8b68834121b9f88a7e64a1f5b85382c8cc08b7787c2e"
+    ],
+    "result": [
+     "Lnx4twjMyIJTuPWhZH6K+LkhQYNoixvD",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x0000000000000000c31b8b68834121b9f88a7e64a1f5b85382c8cc08b7787c2e"
+    ]
+   },
+   "txHash": "0x0000000000000000c31b8b68834121b9f88a7e64a1f5b85382c8cc08b7787c2e"
+  },
+  {
+   "label": "erc20-balanceOf-holder-node2",
+   "node": "node2",
+   "ok": true,
+   "rpc": {
+    "code": 0,
+    "errMsg": null,
+    "resInfo": [
+     "YQbU0u2+5hcEo6NC8D7ptMORo+etMxfy",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x0000000000000000f21733ade7a391c3b4e93ef042a3a30417e6beedd2d40661"
+    ],
+    "result": [
+     "YQbU0u2+5hcEo6NC8D7ptMORo+etMxfy",
+     "NgkBQm2PWjsQheYf1GdaqpPuNVHeqHHbi",
+     "0x0000000000000000f21733ade7a391c3b4e93ef042a3a30417e6beedd2d40661"
+    ]
+   },
+   "txHash": "0x0000000000000000f21733ade7a391c3b4e93ef042a3a30417e6beedd2d40661"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+2026-12-27T03:18:33.753895 old phase waiting
+2026-12-27T03:18:33.780377 wait height 9 9 block1_age_s 863.1
+2026-12-27T03:18:48.788340 wait height 9 10 block1_age_s 878.1
+2026-12-27T03:19:03.800629 wait height 9 10 block1_age_s 893.1
+2026-12-27T03:19:18.809313 wait height 10 10 block1_age_s 908.1
+2026-12-27T03:19:33.819423 wait height 10 10 block1_age_s 923.1
+2026-12-27T03:19:48.827743 wait height 10 10 block1_age_s 938.1
+2026-12-27T03:20:03.836294 wait height 10 11 block1_age_s 953.1
+2026-12-27T03:20:18.845464 wait height 10 11 block1_age_s 968.1
+2026-12-27T03:20:33.854072 wait height 11 11 block1_age_s 983.1
+2026-12-27T03:20:48.864727 wait height 11 11 block1_age_s 998.1
+2026-12-27T03:21:03.873240 wait height 11 11 block1_age_s 1013.1
+2026-12-27T03:21:18.886664 wait height 11 12 block1_age_s 1028.2
+2026-12-27T03:21:33.895084 wait height 11 12 block1_age_s 1043.2
+2026-12-27T03:21:48.905798 wait height 12 12 block1_age_s 1058.2
+2026-12-27T03:22:03.918329 wait height 12 12 block1_age_s 1073.2
+2026-12-27T03:22:18.926214 wait height 12 13 block1_age_s 1088.2
+2026-12-27T03:22:33.934562 wait height 12 13 block1_age_s 1103.2
+2026-12-27T03:22:48.943687 wait height 13 13 block1_age_s 1118.2
+2026-12-27T03:23:03.955816 wait height 13 13 block1_age_s 1133.2
+2026-12-27T03:23:18.964576 wait height 13 13 block1_age_s 1148.2
+2026-12-27T03:23:33.972109 wait height 13 14 block1_age_s 1163.2
+2026-12-27T03:23:48.979950 wait height 13 14 block1_age_s 1178.3
+2026-12-27T03:24:03.989051 wait height 14 14 block1_age_s 1193.3
+2026-12-27T03:24:18.996414 wait height 14 14 block1_age_s 1208.3
+2026-12-27T03:24:34.005394 wait height 14 14 block1_age_s 1223.3
+2026-12-27T03:24:49.013837 wait height 14 15 block1_age_s 1238.3
+2026-12-27T03:25:04.022758 wait height 14 15 block1_age_s 1253.3
+2026-12-27T03:25:19.030731 wait height 15 15 block1_age_s 1268.3
+2026-12-27T03:25:34.038956 wait height 15 15 block1_age_s 1283.3
+2026-12-27T03:25:49.050277 wait height 15 15 block1_age_s 1298.3
+2026-12-27T03:26:04.057980 wait height 15 16 block1_age_s 1313.3
+2026-12-27T03:26:19.066862 wait height 15 16 block1_age_s 1328.3
+2026-12-27T03:26:34.074449 wait height 16 16 block1_age_s 1343.3
+2026-12-27T03:26:49.082410 wait height 16 16 block1_age_s 1358.4
+2026-12-27T03:27:04.090648 wait height 16 17 block1_age_s 1373.4
+2026-12-27T03:27:19.098711 wait height 16 17 block1_age_s 1388.4
+2026-12-27T03:27:34.106344 wait height 17 17 block1_age_s 1403.4
+2026-12-27T03:27:49.114029 wait height 17 17 block1_age_s 1418.4
+2026-12-27T03:28:04.121049 wait height 17 17 block1_age_s 1433.4
+2026-12-27T03:28:19.129205 wait height 17 18 block1_age_s 1448.4
+2026-12-27T03:28:34.137076 wait height 17 18 block1_age_s 1463.4
+2026-12-27T03:28:49.143776 wait height 18 18 block1_age_s 1478.4
+2026-12-27T03:29:04.153108 wait height 18 18 block1_age_s 1493.4
+2026-12-27T03:29:19.161918 wait height 18 18 block1_age_s 1508.4
+2026-12-27T03:29:34.169939 wait height 18 19 block1_age_s 1523.4
+2026-12-27T03:29:49.177220 wait height 18 19 block1_age_s 1538.5
+2026-12-27T03:30:04.189061 wait height 19 19 block1_age_s 1553.5
+2026-12-27T03:30:19.196207 wait height 19 19 block1_age_s 1568.5
+2026-12-27T03:30:34.205298 wait height 19 19 block1_age_s 1583.5
+2026-12-27T03:30:49.217282 wait height 19 20 block1_age_s 1598.5
+2026-12-27T03:31:04.230767 wait height 20 20 block1_age_s 1613.5
+2026-12-27T03:31:19.238613 wait height 20 20 block1_age_s 1628.5
+2026-12-27T03:31:34.246078 wait height 20 20 block1_age_s 1643.5
+2026-12-27T03:31:49.254108 wait height 20 21 block1_age_s 1658.5
+2026-12-27T03:32:04.261561 wait height 20 21 block1_age_s 1673.5
+2026-12-27T03:32:19.269289 wait height 21 21 block1_age_s 1688.5
+2026-12-27T03:32:34.276198 wait height 21 21 block1_age_s 1703.6
+2026-12-27T03:32:49.283481 wait height 21 21 block1_age_s 1718.6
+2026-12-27T03:33:04.292069 wait height 21 22 block1_age_s 1733.6
+2026-12-27T03:33:19.651738 old phase waiting
+2026-12-27T03:33:19.676453 wait height 21 22 block1_age_s 1748.9
+2026-12-27T03:33:34.684746 wait height 22 22 block1_age_s 1764.0
+2026-12-27T03:33:49.692969 wait height 22 22 block1_age_s 1779.0
+2026-12-27T03:34:04.701612 wait height 22 22 block1_age_s 1794.0
+2026-12-27T03:34:19.709265 wait height 22 23 block1_age_s 1809.0
+2026-12-27T03:34:34.720414 wait height 22 23 block1_age_s 1824.0
+2026-12-27T03:34:49.738280 wait height 23 23 block1_age_s 1839.0
+2026-12-27T03:35:04.745400 wait height 23 23 block1_age_s 1854.0
+2026-12-27T03:35:19.753088 wait height 23 23 block1_age_s 1869.0
+2026-12-27T03:35:34.760359 wait height 23 24 block1_age_s 1884.0
+2026-12-27T03:35:49.769885 wait height 24 24 block1_age_s 1899.0
+2026-12-27T03:36:04.776858 wait height 24 24 block1_age_s 1914.1
+2026-12-27T03:36:19.784208 wait height 24 24 block1_age_s 1929.1
+2026-12-27T03:36:34.795211 wait height 24 25 block1_age_s 1944.1
+2026-12-27T03:36:49.802442 wait height 24 25 block1_age_s 1959.1
+2026-12-27T03:37:04.809099 wait height 25 25 block1_age_s 1974.1
+2026-12-27T03:37:19.821377 wait height 25 25 block1_age_s 1989.1
+2026-12-27T03:37:34.831168 wait height 25 25 block1_age_s 2004.1
+2026-12-27T03:37:49.839586 wait height 25 26 block1_age_s 2019.1
+2026-12-27T03:38:04.848837 wait height 25 26 block1_age_s 2034.1
+2026-12-27T03:38:19.864857 wait height 26 26 block1_age_s 2049.1
+2026-12-27T03:38:34.872203 wait height 26 26 block1_age_s 2064.1
+2026-12-27T03:38:49.879004 wait height 26 26 block1_age_s 2079.2
+2026-12-27T03:39:04.887795 wait height 26 27 block1_age_s 2094.2
+2026-12-27T03:39:19.895395 wait height 26 27 block1_age_s 2109.2
+2026-12-27T03:39:34.903148 wait height 27 27 block1_age_s 2124.2
+2026-12-27T03:39:49.909646 wait height 27 27 block1_age_s 2139.2
+2026-12-27T03:40:04.918032 wait height 27 28 block1_age_s 2154.2
+2026-12-27T03:40:19.925824 wait height 27 28 block1_age_s 2169.2
+2026-12-27T03:40:34.932667 wait height 28 28 block1_age_s 2184.2
+2026-12-27T03:40:49.940180 wait height 28 28 block1_age_s 2199.2
+2026-12-27T03:41:04.947049 wait height 28 28 block1_age_s 2214.2
+2026-12-27T03:41:19.954130 wait height 28 29 block1_age_s 2229.2
+2026-12-27T03:41:34.962331 wait height 28 29 block1_age_s 2244.2
+2026-12-27T03:41:49.970179 wait height 29 29 block1_age_s 2259.2
+2026-12-27T03:42:04.978039 wait height 29 29 block1_age_s 2274.3
+2026-12-27T03:42:19.985910 wait height 29 29 block1_age_s 2289.3
+2026-12-27T03:42:34.992813 wait height 29 30 block1_age_s 2304.3
+2026-12-27T03:42:49.999626 wait height 29 30 block1_age_s 2319.3
+2026-12-27T03:43:05.009980 wait height 30 30 block1_age_s 2334.3
+2026-12-27T03:43:20.024680 wait height 30 30 block1_age_s 2349.3
+2026-12-27T03:43:35.035949 wait height 30 30 block1_age_s 2364.3
+2026-12-27T03:43:50.042698 wait height 30 31 block1_age_s 2379.3
+2026-12-27T03:44:05.049912 wait height 30 31 block1_age_s 2394.3
+2026-12-27T03:44:20.065424 wait height 31 31 block1_age_s 2409.3
+2026-12-27T03:44:35.074902 wait height 31 31 block1_age_s 2424.3
+2026-12-27T03:44:50.082000 wait height 31 32 block1_age_s 2439.4
+2026-12-27T03:45:05.088576 wait height 31 32 block1_age_s 2454.4
+2026-12-27T03:45:20.098879 wait height 32 32 block1_age_s 2469.4
+2026-12-27T03:45:35.109732 wait height 32 32 block1_age_s 2484.4
+2026-12-27T03:45:50.120038 wait height 32 32 block1_age_s 2499.4
+2026-12-27T03:46:05.134142 wait height 32 33 block1_age_s 2514.4
+2026-12-27T03:46:20.140779 wait height 32 33 block1_age_s 2529.4
+2026-12-27T03:46:35.152504 wait height 33 33 block1_age_s 2544.4
+2026-12-27T03:46:50.162442 wait height 33 33 block1_age_s 2559.4
+2026-12-27T03:47:05.172731 wait height 33 33 block1_age_s 2574.4
+2026-12-27T03:47:26.489231 old phase waiting
+2026-12-27T03:47:28.013984 conditions met at heights 33 -1 block1_age_s 2595.8
+2026-12-27T03:47:28.342163 old2 stopped
+2026-12-27T03:47:36.349323 balance before consolidation 0.000000000
+2026-12-27T03:47:38.532542 xfertonew output [?2004hEnter Admin password>**************
+[?2004l[?2004hxdag> xfertonew
+[?2004lTransaction :{ 
+nmpWsqVUCg2Eqe9mrj29itx2CrwWJr3Z
+}, it will take several minutes to complete the transaction.
+[?2004hxdag> quit
+[?2004l[31mUnknown command: quit[0m
+[?2004hxdag> 
+2026-12-27T03:50:03.627148 funded 3071.900000000 attempt 0
+2026-12-27T03:50:03.842187 sent legacy memo XRC1 preactivation legacy memo 01 {"code": 0, "errMsg": null, "resInfo": ["Xjj0I2WZGxe+x908PhLHpuYXeUaI5g8C"], "result": ["Xjj0I2WZGxe+x908PhLHpuYXeUaI5g8C"]}
+2026-12-27T03:50:05.041419 sent legacy memo XRC1 preactivation legacy memo 02 {"code": 0, "errMsg": null, "resInfo": ["BInf0wimrUfL+JJIrfM55LetXjejs2iT"], "result": ["BInf0wimrUfL+JJIrfM55LetXjejs2iT"]}
+2026-12-27T03:50:06.242569 sent legacy memo XRC1 preactivation legacy memo 03 {"code": 0, "errMsg": null, "resInfo": ["9jMgEAi1QNcTdS+upbTet7DjZ5ZGlXsp"], "result": ["9jMgEAi1QNcTdS+upbTet7DjZ5ZGlXsp"]}
+2026-12-27T03:53:35.481106 memo balance before/after 3071.900000000 3059.900000000 height 39
+2026-12-27T03:54:47.597728 stopping old1 at 40 22bbdff127667adbe7df5e60755ee5d71ccca039cd4caca0e8a61d9342245055
+2026-12-27T03:55:00.818908 old phase complete 40 22bbdff127667adbe7df5e60755ee5d71ccca039cd4caca0e8a61d9342245055

@@ -1,0 +1,40 @@
+### node1 activation and reorg
+2026-12-27 | 04:27:47.589 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=200, stateDigest=0000000000000000000000000000000000000000000000000000000000000000
+2026-12-27 | 04:46:13.203 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=200, stateDigest=0000000000000000000000000000000000000000000000000000000000000000
+2026-12-27 | 06:06:02.319 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=e6d1dba4191253b0ef228ac1553177eeedf92033ad5ea18b28a45a150b97b678
+2026-12-27 | 06:06:56.190 [XdagClient-thread-1] [INFO] [io.xdag.core.BlockchainImpl:664] -- XDAG:Before unwind, height = 115, After unwind, height = 112, unwind number = 3
+2026-12-27 | 06:07:06.503 [SyncManager-thread-1] [INFO] [io.xdag.consensus.SyncManager:389] -- sync done, the last main block number = 120
+### node2 reorg
+2026-12-27 | 04:27:45.530 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=200, stateDigest=0000000000000000000000000000000000000000000000000000000000000000
+2026-12-27 | 04:46:10.898 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=200, stateDigest=0000000000000000000000000000000000000000000000000000000000000000
+2026-12-27 | 05:19:40.115 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=419fcd6350f15ed890a9ad0fe9cb439a8abf3467e0354486f184b7b3c6aba5c3
+2026-12-27 | 06:06:04.871 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=e6d1dba4191253b0ef228ac1553177eeedf92033ad5ea18b28a45a150b97b678
+2026-12-27 | 06:06:56.182 [XdagClient-thread-1] [INFO] [io.xdag.core.BlockchainImpl:664] -- XDAG:Before unwind, height = 115, After unwind, height = 112, unwind number = 3
+2026-12-27 | 06:07:09.232 [SyncManager-thread-1] [INFO] [io.xdag.consensus.SyncManager:389] -- sync done, the last main block number = 120
+### node3 snapshot and reorg
+enable snapshot:true
+init snapshot...
+init snapshotJ done
+Our balance: 37888.400000000
+All amount: 83967.998577568
+2026-12-27 | 04:27:46.172 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=200, stateDigest=0000000000000000000000000000000000000000000000000000000000000000
+2026-12-27 | 05:19:58.238 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=419fcd6350f15ed890a9ad0fe9cb439a8abf3467e0354486f184b7b3c6aba5c3
+2026-12-27 | 05:22:26.731 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=320313b5a2b51a7041ef56e42e6e6cb721d9a98beac8156080a50e385f6ecbf4
+2026-12-27 | 05:54:40.941 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=74491532cb252c1f520cc1282f304777815d9e634045939db58cb65025ce6dd7
+2026-12-27 | 06:09:49.023 [main] [INFO] [io.xdag.xrc.XrcEngine:335] -- XRC engine initialised: chainId=22598, activationHeight=55, evm=byzantium+constantinople, baseFee=100, stateDigest=14172b981eb79c142a5dcae3f5d54fbe672a79b4166fa8c4b891165da899afbd
+2026-12-27 | 06:10:53.151 [SyncManager-thread-1] [INFO] [io.xdag.consensus.SyncManager:389] -- sync done, the last main block number = 120
+### node1 execution h41 memos
+2026-12-27 04:32:00.551 - ========== Main Block: 0x0000000000000000bed855e5d90954a0d221c708e68498a75a43f72e2ddb8812 ==========
+2026-12-27 04:32:00.553 - TxBlock   | Hash: 0x000000000000000063d32b55043f11e399fe6eed5b2c71867806ddf8a318eaaf | State: 1
+2026-12-27 04:32:00.553 - TxBlock   | Hash: 0x00000000000000002486df4158a90cdd3b0f7447838cc1ec7b43c4f621ae2302 | State: 1
+2026-12-27 04:32:00.554 - TxBlock   | Hash: 0x00000000000000002dfcde388a50625d642afb62dbcf8029f6b9d54bb25ba82f | State: 1
+2026-12-27 04:33:04.030 - ========== Main Block: 0x0000000000000000226b8afbc9ca16ed1bfc7ad9b865964f16b2dc5c6e5014a2 ==========
+### old reference h39/h40
+2026-12-27 03:44:00.738 - TxBlock   | Hash: 0x0000000000000000d9bd2616bc0a76dc8abd3dae66efa9840d0a54a5b2566a9e | State: 1
+2026-12-27 03:45:04.227 - ========== Main Block: 0x000000000000000085a0bdbea30c00ba2bf54d6a93fbfa62e0f9f449d21d335a ==========
+2026-12-27 03:46:08.737 - ========== Main Block: 0x000000000000000035d3c6783e74d8104204f9e8fedf89b8b31e8e1a847c553d ==========
+2026-12-27 03:47:12.225 - ========== Main Block: 0x0000000000000000e4780748a00464e10fdae197d59c650bd407a94cefc8915a ==========
+2026-12-27 03:47:12.226 - TxBlock   | Hash: 0x0000000000000000020fe688467917e6a6c7123e3cddc7be171b996523f4385e | State: 1
+2026-12-27 03:47:12.226 - TxBlock   | Hash: 0x00000000000000009368b3a3375eadb7e439f3ad4892f8cb47ada608d3df8904 | State: 1
+2026-12-27 03:47:12.226 - TxBlock   | Hash: 0x0000000000000000297b95469667e3b0b7deb4a5ae2f7513d740b508102033f6 | State: 1
+2026-12-27 03:48:16.776 - ========== Main Block: 0x0000000000000000e7df5e60755ee5d71ccca039cd4caca0e8a61d9342245055 ==========

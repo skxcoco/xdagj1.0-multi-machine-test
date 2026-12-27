@@ -1,0 +1,9 @@
+2026-12-27T04:46:08.045101 all nodes at pre-activation height 54
+2026-12-27T04:46:15.093084 node1 stopped at 54
+2026-12-27T04:46:23.317963 node2 stopped for archive
+2026-12-27T04:46:23.747403 archived node2 store 118452 60294b3dc1507749
+2026-12-27T04:46:28.621850 node2/node1 restarted
+2026-12-27T04:46:28.858404 collected node1 height 54
+2026-12-27T04:46:29.009732 collected node2 height 54
+2026-12-27T04:46:29.084988 collected node3 height 54
+2026-12-27T04:46:29.085162 checkpoint complete

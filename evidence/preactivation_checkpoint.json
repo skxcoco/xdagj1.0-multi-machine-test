@@ -1,0 +1,12 @@
+{
+ "archive": "/home/user/xrc-run/evidence/preactivation-h54-node2.tgz",
+ "archiveBytes": 118452,
+ "archiveSha256": "60294b3dc1507749e358133fb03bea49ee80b6a25692dda081977174a223d5b7",
+ "hashes": {
+  "node1": "22061dfdf7327465ec02eca3d497bb5eb4384b30f05ad177205dd0fe65701a1d",
+  "node2": "22061dfdf7327465ec02eca3d497bb5eb4384b30f05ad177205dd0fe65701a1d",
+  "node3": "22061dfdf7327465ec02eca3d497bb5eb4384b30f05ad177205dd0fe65701a1d"
+ },
+ "height": 54,
+ "phase": "preactivation_checkpoint"
+}

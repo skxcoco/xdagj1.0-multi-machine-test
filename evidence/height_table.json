@@ -1,0 +1,1010 @@
+[
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "11.700000000",
+   "node2": "0.000000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "22bbdff127667adbe7df5e60755ee5d71ccca039cd4caca0e8a61d9342245055",
+  "height": 40
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "bd349e78102c1da8bed855e5d90954a0d221c708e68498a75a43f72e2ddb8812",
+  "height": 41
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "bbfcd3676babd0c7226b8afbc9ca16ed1bfc7ad9b865964f16b2dc5c6e5014a2",
+  "height": 42
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "ed1b541e07356e228db478a81b8ac3f12cd41e8a2acb4fe3bcf1372fd06436ef",
+  "height": 43
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "1c0f172503690bb651b1c9941dde3a00fd0e80aeb67e8a65d0d805b1b0fc7a88",
+  "height": 44
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "cfed1d36cdac8edff03f4b45c37979fb22da2a8102a2bda2b58cd869ebf6c359",
+  "height": 45
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "cc16e4f5d29eba94a469c8e2bc1179ab8dec8f6f2e74951560538cac4391e66b",
+  "height": 46
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "7f7e7a1e345802c688133b70aef71c7ebdc00c875c8697d9d5c3c215f51b8222",
+  "height": 47
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "d158ddef50ed1e93a64de51723370b16f7728f72936a3bc69c1f724dc443ec83",
+  "height": 48
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "7b043763a69ad936f3605ac346e1bce278ed4a6f8986881c1e3481f53053f20d",
+  "height": 49
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "e07c793999e8105d853dff2d6b8bb9da0b9072c25502d8a0974f9bf1bb22d56d",
+  "height": 50
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "9d09e455ef7a35a76a9fcfe66da5c26f089992d8866ce1998e00712aaa144841",
+  "height": 51
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "e9e34fd968cc93eaf27bf4a2293e27caa01cb480d60c1710fb6490d96a3d3b0f",
+  "height": 52
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "86907f9133037a93ddbc6233c7dd16365b5c07a33633af9665e2d468f33d01e7",
+  "height": 53
+ },
+ {
+  "applied": -1,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 200,
+  "burnedNative": 0,
+  "digest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "gasUsed": 0,
+  "hash": "22061dfdf7327465ec02eca3d497bb5eb4384b30f05ad177205dd0fe65701a1d",
+  "height": 54
+ },
+ {
+  "applied": 55,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 175,
+  "burnedNative": 0,
+  "digest": "0xd5b271dbe8edcff46ce6ee44fdab538d2bb144f57fbf9a71f435c6462655b384",
+  "gasUsed": 0,
+  "hash": "c1eb219ef34160f37bed66264000866e68f36133bbb92ce910bb43df3f451f68",
+  "height": 55
+ },
+ {
+  "applied": 56,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 154,
+  "burnedNative": 0,
+  "digest": "0x945501ffedb90f8fd496973d432d39b1c601ea7fdab178b727d553463914cfd6",
+  "gasUsed": 0,
+  "hash": "35905b13e87c082418fcd5bac1d8f995ca12eab477a7b3b373be80c9b1a54d55",
+  "height": 56
+ },
+ {
+  "applied": 57,
+  "balances": {
+   "node1": "8.700000000",
+   "node2": "2.700000000",
+   "node3": "3059.900000000"
+  },
+  "baseFee": 135,
+  "burnedNative": 0,
+  "digest": "0x37baaa1ce876c49fc406768386342c69641787dec8601af6ae85e69f911910ff",
+  "gasUsed": 0,
+  "hash": "177f823c938b2841c08c407a86427cfe7ea2ab77e3deb4fd6381016aff85c860",
+  "height": 57
+ },
+ {
+  "applied": 58,
+  "balances": {
+   "node1": "308.600000000",
+   "node2": "2.700000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 119,
+  "burnedNative": 0,
+  "digest": "0xb922e7d25d0ff85d40a24b6e77b4c74166b87f2eb2223eefe9a3be0088b2cf78",
+  "gasUsed": 0,
+  "hash": "491113371ed8dc69641493ba42ec83458e5e6e29aa651ff84b85c4836b35599e",
+  "height": 58
+ },
+ {
+  "applied": 59,
+  "balances": {
+   "node1": "308.600000000",
+   "node2": "2.700000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 105,
+  "burnedNative": 0,
+  "digest": "0x3d1a9bd796d9359ef395d77f15bc8c7d26276892164e1d63d37c6317dc91dde3",
+  "gasUsed": 0,
+  "hash": "885616002395a3039bac3ca83ccc39163a02d048a076125c901c485cae471b93",
+  "height": 59
+ },
+ {
+  "applied": 60,
+  "balances": {
+   "node1": "308.600000000",
+   "node2": "2.700000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 0,
+  "digest": "0xc0e96513e27bf558a6933f33f2f55d29e047caa96ffd5e5332b8c4475474e78b",
+  "gasUsed": 0,
+  "hash": "8dee884a86e69546513286681a24be6a30deeb0e4b4d97ccbf0dd635d06aaa32",
+  "height": 60
+ },
+ {
+  "applied": 61,
+  "balances": {
+   "node1": "208.600000000",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 0,
+  "digest": "0xc82186a8fffcec997370ecb5edacc9944ce5e2fa07a413b06c8b9db6757c305b",
+  "gasUsed": 0,
+  "hash": "7bbbfa8de4bee8bec7662cef5de73e7d064d6bd6e3e3c99a83fdec4e80e616d6",
+  "height": 61
+ },
+ {
+  "applied": 62,
+  "balances": {
+   "node1": "208.600000000",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 0,
+  "digest": "0xcc79ee4fc7bb4b2e0811ee62b6fe3ada05f4a28108c8fa40895bf9fd3aa4af79",
+  "gasUsed": 0,
+  "hash": "9065c33790919c92af783a2ed871de25dbce7317a2229ea10a14ea1f4a0ba671",
+  "height": 62
+ },
+ {
+  "applied": 63,
+  "balances": {
+   "node1": "208.600000000",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 0,
+  "digest": "0xabe32a9ca8ba4a06c859ff5c6492eb2cfe1aa16e80f6ae5d92749acd1431e10e",
+  "gasUsed": 0,
+  "hash": "e521514e364cc526ff28ea008fee651cc8761cddbe4bbbf5630c63256e816b55",
+  "height": 63
+ },
+ {
+  "applied": 64,
+  "balances": {
+   "node1": "208.597746316",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 8679500,
+  "digest": "0x9835bcc68c0ef934ca496274648ac8c45a1e6dc28c25571e663da6100e8b1bb4",
+  "gasUsed": 86795,
+  "hash": "8331fb62db07cddfd589f15e8903d74fcc247e20a17b14613dd5efafabeb615b",
+  "height": 64
+ },
+ {
+  "applied": 65,
+  "balances": {
+   "node1": "208.597746316",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 8679500,
+  "digest": "0xb8525806d9ffb0ebaa25d5f68df4d5854d54b018799b20ca05f8a8a78665f245",
+  "gasUsed": 0,
+  "hash": "a91c1caad76fa4188284a10e14bab3a1af4d418d817d4d575b368c91d8a44df4",
+  "height": 65
+ },
+ {
+  "applied": 66,
+  "balances": {
+   "node1": "208.597746316",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 8679500,
+  "digest": "0xaabfd3e8974ee25c3e5faf8daef698bd2cf5d7efed0c48a8bf4e6ee740f88d35",
+  "gasUsed": 0,
+  "hash": "e23f610d7f77e1a27da7b1b5b7b2f689c741b987f7ed27dae0e7e6e2aca81d60",
+  "height": 66
+ },
+ {
+  "applied": 67,
+  "balances": {
+   "node1": "208.595638756",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 17231400,
+  "digest": "0x49daf91c985bde9d2cdd6fc943403c23e30cf020933ae2040dde7e4e521e7910",
+  "gasUsed": 85519,
+  "hash": "70cbb04c3287127db91f959f7d28aa1f4947a772f46d3bfd31a76015a18dff73",
+  "height": 67
+ },
+ {
+  "applied": 68,
+  "balances": {
+   "node1": "208.595638756",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 17231400,
+  "digest": "0xd60a4f65d747d7d3c7daa1bfb5516a47046238a5bf88a5da3f5d1be9a4271bfc",
+  "gasUsed": 0,
+  "hash": "870aa646867db1622e85be851c969a42b7c9ece4c2c4676e322cd0b5b16e2347",
+  "height": 68
+ },
+ {
+  "applied": 69,
+  "balances": {
+   "node1": "208.595638756",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 17231400,
+  "digest": "0xe42fae7a6eaab99af49aa2ce970c0eff9ca021bf91cfef851e938b6cbba213bb",
+  "gasUsed": 0,
+  "hash": "ea658a34ba66a863a60036230596247a98c828c1ccff0b691c8472573bee0346",
+  "height": 69
+ },
+ {
+  "applied": 70,
+  "balances": {
+   "node1": "208.593559229",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 25762900,
+  "digest": "0x6b07720dffc6f19f660766d94c1f39dcb825bafdcd41d60e3c5440b768f85794",
+  "gasUsed": 85315,
+  "hash": "8c10dac96460434c2f75f53669ea70eb13b52770491dc5a334c632b314d2124d",
+  "height": 70
+ },
+ {
+  "applied": 71,
+  "balances": {
+   "node1": "208.593559229",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 25762900,
+  "digest": "0xb73bd23438721bd6c7af2b6eb3c2e26dd8908acbb0ce2c940419719de6fad474",
+  "gasUsed": 0,
+  "hash": "1d14c92403abb6dbb15d9addb66637cdf0f9165bc979579362731f1caef793d3",
+  "height": 71
+ },
+ {
+  "applied": 72,
+  "balances": {
+   "node1": "208.593559229",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 25762900,
+  "digest": "0xb70f4a0f7e36d8ecc26d2530d9a77bb584cd1028146d01015d532f2521aec906",
+  "gasUsed": 0,
+  "hash": "067a507de86473263fbd34fa7e1549b72be470fecdf5a8c580e4fab683789d68",
+  "height": 72
+ },
+ {
+  "applied": 73,
+  "balances": {
+   "node1": "208.403269841",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 246349600,
+  "digest": "0x1408e4d1aaddff6a9e147256e6948a0116426b5561040081809ec86397b953f7",
+  "gasUsed": 2205867,
+  "hash": "e86fc40957f0fce326edeb2bd660186cdeab74ab9e6400ad81e3ce7c64012321",
+  "height": 73
+ },
+ {
+  "applied": 74,
+  "balances": {
+   "node1": "208.403269841",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 246349600,
+  "digest": "0x8399ab86166b9687497080359a07b1da4bf9579c9123740bcb5eb56b6fd971fa",
+  "gasUsed": 0,
+  "hash": "2a2917b401eeb5e7dc979e83e0391d4dfc0a8f4ea5b8129eac9dbca084b6fcbc",
+  "height": 74
+ },
+ {
+  "applied": 75,
+  "balances": {
+   "node1": "208.403269841",
+   "node2": "102.600000000",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 246349600,
+  "digest": "0x05062a6cd8c657b8cb7ea8e961d5ddb58f8788d38e4433ab05fc66ee1e9aa8b6",
+  "gasUsed": 0,
+  "hash": "657ae21df792d20e4ec7abb04e7c4061ce7e0d28deae2c558da17c256607e0ef",
+  "height": 75
+ },
+ {
+  "applied": 76,
+  "balances": {
+   "node1": "208.421457523",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 255029100,
+  "digest": "0x86ef2c55198fe57e592b176d257147fb36522ade670cf339450d1b437138af7d",
+  "gasUsed": 86795,
+  "hash": "58da22b5a87f0847f034b53817b5c48f9aedf8daf4f941b3206b2069859cf681",
+  "height": 76
+ },
+ {
+  "applied": 77,
+  "balances": {
+   "node1": "208.421457523",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 255029100,
+  "digest": "0x28c48f1907bdaa1470028487d0400220d2954296b4ac96fe932b6bf047e5da69",
+  "gasUsed": 0,
+  "hash": "c4d51ae66a3a0a606734ce9c6b2e9773d9bda05c2fa453c04013288cb3bc40bf",
+  "height": 77
+ },
+ {
+  "applied": 78,
+  "balances": {
+   "node1": "208.421457523",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 255029100,
+  "digest": "0xfd4ae4e3b55f622a397b69736911d1ab30657b1e1d58312f9e7fb7e57075ca44",
+  "gasUsed": 0,
+  "hash": "fd980753ddc1925c9f84d9f60376c609c5441f64cd497a5f32d9c25b9da2d416",
+  "height": 78
+ },
+ {
+  "applied": 79,
+  "balances": {
+   "node1": "208.419015316",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 262318300,
+  "digest": "0x1eff332806282387c0bcd10b07c28a05bcbe7f26627f051359ca4cbce8b15823",
+  "gasUsed": 72892,
+  "hash": "f21d00d09a30d5c5c74f4c040939bed3fc2629a8b932f530d2c671de560bd983",
+  "height": 79
+ },
+ {
+  "applied": 80,
+  "balances": {
+   "node1": "208.419015316",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 262318300,
+  "digest": "0x98c6a6af8025d526c8d7a27f12942d6c93f3852873719ed628635cb8d26c5137",
+  "gasUsed": 0,
+  "hash": "113b4b54a2c9ea13728154dfec884855efdb2cf7c527fd494034a5fb7f4666ac",
+  "height": 80
+ },
+ {
+  "applied": 81,
+  "balances": {
+   "node1": "208.419015316",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 262318300,
+  "digest": "0xef0a09475f688b53cf888661d08768572ea445303706cef782650393cf1e5086",
+  "gasUsed": 0,
+  "hash": "5d61b62b833fbb441f82fdd8446262f564d797eaa389f511a05addd868582cc8",
+  "height": 81
+ },
+ {
+  "applied": 82,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x419fcd6350f15ed890a9ad0fe9cb439a8abf3467e0354486f184b7b3c6aba5c3",
+  "gasUsed": 52814,
+  "hash": "73dc0a3d5487552cb23a72de362d2f7912e68f6441b13a32fb138d2ec4cccb81",
+  "height": 82
+ },
+ {
+  "applied": 83,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0xbc526c5839711b262d832fc9dc4f7a3cf0941f913a8c93ca7f2ba823ebbd42da",
+  "gasUsed": 0,
+  "hash": "d4d56984b5bfa228d985a2bc25d5e9e6a70ba22f6ceeb931923dad7ff94b76d7",
+  "height": 83
+ },
+ {
+  "applied": 84,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x60aa560f6c85e6bad07c558165292fb1985d945b8e0819f0973dff925c75196f",
+  "gasUsed": 0,
+  "hash": "c4b65378bf70f8036647dadf3912030754db2e94023a4a0de04d64025070eb20",
+  "height": 84
+ },
+ {
+  "applied": 85,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x320313b5a2b51a7041ef56e42e6e6cb721d9a98beac8156080a50e385f6ecbf4",
+  "gasUsed": 0,
+  "hash": "1b0f665d3fa7d2893b64f976015354cb35ec5a96c7f7d39127c398569da1a2e7",
+  "height": 85
+ },
+ {
+  "applied": 87,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x348bbda06cbd16e7753f03e7629582e2fa799d1a591014cfb20d2340192546dd",
+  "gasUsed": 0,
+  "hash": "3071550626e9f86529982c91890d9a20ef840326b4c2135a7d0eaba219465872",
+  "height": 87
+ },
+ {
+  "applied": 88,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x22467db72a8a178209369e4a7fb7ba54f95332ffd77854bf2f6c995ca305d84b",
+  "gasUsed": 0,
+  "hash": "4dc5fa906c6158f16024e305052797f9e90c776b2c0c6ac47cf85e98120f3df7",
+  "height": 88
+ },
+ {
+  "applied": 89,
+  "balances": {
+   "node1": "208.417785644",
+   "node2": "102.579558634",
+   "node3": "2759.900000000"
+  },
+  "baseFee": 100,
+  "burnedNative": 267599700,
+  "digest": "0x78f3ebc563392ff4916711c3462b764d1f9970274d4a41fa111f8fef4b029831",
+  "gasUsed": 0,
+  "hash": "d9e4bc307638fc33bef2c739d3f621f4e581da4ccddd9fe9e6af79c2ed3056ce",
+  "height": 89
+ },
+ {
+  "applied": 90,
+  "balances": {
+   "node1": "208.436327206",
+   "node2": "102.567261916",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 298670300,
+  "digest": "0x0942f6c339d8d554483046d8afc0034aa50d660ba06f6ee6a6c51c565010221f",
+  "gasUsed": 310706,
+  "hash": "be225e02716442738df9c6b1783db3f9e3e4d9e09083967b6f414c2435b6f1f1",
+  "height": 90
+ },
+ {
+  "applied": 91,
+  "balances": {
+   "node1": "208.436327206",
+   "node2": "102.567261916",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 298670300,
+  "digest": "0x00bbdafed56f9a0a5338233c6b184685b8451de94551f192fca7361993182aec",
+  "gasUsed": 0,
+  "hash": "ea50f9589f86bb47137ab166e52817a632b4fe96d68c3adacaa0f04148d86b48",
+  "height": 91
+ },
+ {
+  "applied": 92,
+  "balances": {
+   "node1": "208.436327206",
+   "node2": "102.567261916",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 298670300,
+  "digest": "0x24947a82f84f5e38a22693ef9b8d6ac6bb74170f92c9425a7d1a7e12b450ad44",
+  "gasUsed": 0,
+  "hash": "ce37d80103f41b62cc86263290fe6b4cae282dc3f8827415b41706d73d48d059",
+  "height": 92
+ },
+ {
+  "applied": 93,
+  "balances": {
+   "node1": "208.447619515",
+   "node2": "102.554714906",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 304059200,
+  "digest": "0x75389e48aae5c45a5bc4c1f8af3b0133651f17cb2156a70a3c2df47aeae2e3d2",
+  "gasUsed": 53889,
+  "hash": "acaf71409e0150b0c20309c93c4b4ac5c70630088a7fb593cfabeaa4eb96a8aa",
+  "height": 93
+ },
+ {
+  "applied": 94,
+  "balances": {
+   "node1": "208.447619515",
+   "node2": "102.554714906",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 304059200,
+  "digest": "0xad638140f4314f90761eaa46135dd204b3a9bcba80bc81a3a2df71884a7ba314",
+  "gasUsed": 0,
+  "hash": "1e3f9d1aa3fa854f9b2c9d0eca1b91ca116add9cc7c6abbb3f2e145ba7dc6e02",
+  "height": 94
+ },
+ {
+  "applied": 95,
+  "balances": {
+   "node1": "208.447619515",
+   "node2": "102.554714906",
+   "node3": "2759.886520969"
+  },
+  "baseFee": 100,
+  "burnedNative": 304059200,
+  "digest": "0xf7855eff61acf8d9c53243645ab73bb45cc25eab559e999191af9c4104723c68",
+  "gasUsed": 0,
+  "hash": "6df4500a0fbd823ff4d7c9591783e6f080e673e81aac51327ff1f0970c91d0d1",
+  "height": 95
+ },
+ {
+  "applied": 96,
+  "balances": {
+   "node1": "208.470547280",
+   "node2": "102.541235874",
+   "node3": "2758.873027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x6d93be7150dccb23861e801f40e393be5e5293922f2396094236a79301463b04",
+  "gasUsed": 173740,
+  "hash": "abb093f69e7171974bb1afbda6a44f0057c8fa70d7a02e029711f3cee8a33325",
+  "height": 96
+ },
+ {
+  "applied": 97,
+  "balances": {
+   "node1": "208.470547280",
+   "node2": "102.541235874",
+   "node3": "2758.873027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x584e137a728469794ffed8968e04f46da41639dd1dcfc73d28ea07961d64444f",
+  "gasUsed": 0,
+  "hash": "b33eca8970aa31cce7cb5853b1bb0b67d38a8bdcc76fcfddbbe558e3e724eb68",
+  "height": 97
+ },
+ {
+  "applied": 98,
+  "balances": {
+   "node1": "208.470547280",
+   "node2": "102.541235874",
+   "node3": "2758.873027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x073aaeeca92322da617771cf1f82f19515ed8152509086288c51ae1fcdb39ea1",
+  "gasUsed": 0,
+  "hash": "881cff06f21e7931b769c70fba3ad5296d78458ef9d5f8c04488fe679d5915bb",
+  "height": 98
+ },
+ {
+  "applied": 99,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0xf2c444a06591b9604a42bd2c5e243ffab38ed84e6ef3e7252e4083fa0ba7e5f4",
+  "gasUsed": 0,
+  "hash": "b128bec0fd0ab9b5efe6a7526a374b17bc9a65cb9b1f3eca682aa2fcbb600253",
+  "height": 99
+ },
+ {
+  "applied": 100,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0xe09baa789407696b54a48d5cbf38701da9f25687585c6ed6b9dba542cafbd272",
+  "gasUsed": 0,
+  "hash": "c0fae615b7d93f907bd432ab9829be0b5e36076545ea024eec392b7ed3b2165e",
+  "height": 100
+ },
+ {
+  "applied": 101,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x7cdd029de0d1426abf3cfb3929b489b7807265d7fbecf3b04a3bc819c5c5ad5a",
+  "gasUsed": 0,
+  "hash": "709a13f056a3d0bd000d3147289c10ca808cad10f75bfc2dd8d23962b874eb3b",
+  "height": 101
+ },
+ {
+  "applied": 102,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x81ec0b49c773f5ad96f1ff3bee1c0946a9ccbc20116179d639f4d3fb2dab7d50",
+  "gasUsed": 0,
+  "hash": "cb1ba9c493259f1eaed5cc0155c587ee5cfe5682ac1802ff561adf522aea3336",
+  "height": 102
+ },
+ {
+  "applied": 103,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x3e4031557b005d25fc7e0258cca36cf721327eb3c0a281c2bb236d6f0193fd27",
+  "gasUsed": 0,
+  "hash": "a718f7295f4502770a3fdd3fed14219f521dd76741215b9d6957e889894699d3",
+  "height": 103
+ },
+ {
+  "applied": 104,
+  "balances": {
+   "node1": "208.370547280",
+   "node2": "102.441235874",
+   "node3": "2758.773027036"
+  },
+  "baseFee": 100,
+  "burnedNative": 321433200,
+  "digest": "0x587c5c2e4b1f3a3cc161ef4c91717003d2532dda309f1139c73115c4c99f8980",
+  "gasUsed": 0,
+  "hash": "8befa87b37fadf59a10248112f55ab5fae05d0de80cc6107042769e2b0e8e37c",
+  "height": 104
+ },
+ {
+  "applied": 105,
+  "balances": {
+   "node1": "208.381839590",
+   "node2": "102.441235874",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 326822100,
+  "digest": "0xd576204ae961021dd1610b4c47d55167bf1f942b530263f559363a2e092c104a",
+  "gasUsed": 53889,
+  "hash": "0cb8f773550a12820a209da6aff75a0f1acd10a0df63f27d3ef311972ef740b3",
+  "height": 105
+ },
+ {
+  "applied": 106,
+  "balances": {
+   "node1": "208.381839590",
+   "node2": "102.441235874",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 326822100,
+  "digest": "0xdf78e569d96ade1a134e1ac2b0f7c4efbd5ccf84139fb20c31bfd17f1031b330",
+  "gasUsed": 0,
+  "hash": "f9a681518f21e6564f12d8551b894ee81722fe4c7788f77efcf5d0fed70114f4",
+  "height": 106
+ },
+ {
+  "applied": 107,
+  "balances": {
+   "node1": "208.381839590",
+   "node2": "102.441235874",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 326822100,
+  "digest": "0x77b073be37983c0d7f9dbe909d88d0b926c1e4a897f8f4797714cb15131f0f64",
+  "gasUsed": 0,
+  "hash": "8f4d192d3c8c5d0e32bce91e8cfde56e0b514bdcf1ddc73916a62dbb2b4d3e6d",
+  "height": 107
+ },
+ {
+  "applied": 108,
+  "balances": {
+   "node1": "210.244484739",
+   "node2": "100.112929438",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 104,
+  "burnedNative": 2326822100,
+  "digest": "0x15f9eb61d136c88949f369fc577b7dc5e92d65f8100d44bc3eb2cc43347c7765",
+  "gasUsed": 20000000,
+  "hash": "8ee6f6fa368ed8ea8cbb08074da07a70562c96f83a084a9d288af23fedb979e4",
+  "height": 108
+ },
+ {
+  "applied": 109,
+  "balances": {
+   "node1": "210.244484739",
+   "node2": "100.112929438",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 2326822100,
+  "digest": "0x805386c476c1ca0944d49fef19ae2ffb21c89bd8bf9a5268da3be1b6ce70b8f6",
+  "gasUsed": 0,
+  "hash": "d4f4fe14d80f7b6140611105b4b7f37250d6708d407778c366e79d55a575bfab",
+  "height": 109
+ },
+ {
+  "applied": 110,
+  "balances": {
+   "node1": "210.244484739",
+   "node2": "100.112929438",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 2326822100,
+  "digest": "0x9db6c60b98cd58af3159bb0537c2c99b09604e761d82c9e55945ab9e880f5fad",
+  "gasUsed": 0,
+  "hash": "e956544e9f9368ad65c914a5f033d205e5ec8a1d4a90e088379522fb7eb55d6a",
+  "height": 110
+ },
+ {
+  "applied": 111,
+  "balances": {
+   "node1": "210.244484739",
+   "node2": "100.112929438",
+   "node3": "2758.760480026"
+  },
+  "baseFee": 100,
+  "burnedNative": 2326822100,
+  "digest": "0x8f4c25148a94f3f2fd9a9a0ead4d7c0f783fbae1b8f10e965886e0f1a724a3a0",
+  "gasUsed": 0,
+  "hash": "d2db9df43795d7fc43e5ce97bae2163376f83bafc9bf5c96e1dbb3b79065ce50",
+  "height": 111
+ },
+ {
+  "applied": 112,
+  "balances": {
+   "node1": "210.266067977",
+   "node2": "100.100065777",
+   "node3": "2758.747933015"
+  },
+  "baseFee": 100,
+  "burnedNative": 2343260800,
+  "digest": "0x74491532cb252c1f520cc1282f304777815d9e634045939db58cb65025ce6dd7",
+  "gasUsed": 164387,
+  "hash": "1c65494cb9cd9c8673b8566ea49dfed024b4a8a7026b03de83ceeb3c2379ebe4",
+  "height": 112
+ }
+]

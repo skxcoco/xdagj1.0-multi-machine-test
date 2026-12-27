@@ -1,0 +1,9 @@
+[INFO] RandomXNative: Native methods registration attempted for 'randomx'.
+[INFO] RandomXUtils: Native recommended flags value: 106
+[INFO] RandomXUtils: Parsed native flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+[INFO] RandomXUtils: Final recommended flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+Dec 27, 2026 4:48:05 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+telnetd is running on 127.0.0.1:6013
+Dec 27, 2026 4:48:05 AM org.jline.builtins.telnet.PortListener run
+INFO: Listening to Port 6,013 with a connectivity queue size of 10.

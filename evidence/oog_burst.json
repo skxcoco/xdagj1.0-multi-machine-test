@@ -1,0 +1,125 @@
+{
+ "after": {
+  "node1": {
+   "baseFee": 104,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 20000000,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 117
+  },
+  "node2": {
+   "baseFee": 104,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 20000000,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 117
+  },
+  "node3": {
+   "baseFee": 104,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 20000000,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 117
+  }
+ },
+ "before": {
+  "node1": {
+   "baseFee": 100,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 53889,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 112
+  },
+  "node2": {
+   "baseFee": 100,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 53889,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 112
+  },
+  "node3": {
+   "baseFee": 100,
+   "baseFeeBurned": true,
+   "blockGasLimit": 30000000,
+   "blockGasTarget": 15000000,
+   "gasPriceUnit": "native XDAG units per gas (1 XDAG = 2^32 units)",
+   "lastBlockGasUsed": 53889,
+   "maxGasPerTransaction": 10000000,
+   "maxGasPrice": 1000000000,
+   "minBaseFee": 100,
+   "suggestedGasPrice": 112
+  }
+ },
+ "pending": [],
+ "receipts": {
+  "batch-oog-burst-node1": {
+   "blockHash": "0x00000000000000008cbb08074da07a70562c96f83a084a9d288af23fedb979e4",
+   "contract": "0x9f078c46de8f06e3ee194edbd78c10d0f651500a",
+   "contractAddress": "FVsUwehMfAnGLpTCbrRu96Lk7BactiHvd",
+   "error": "out of gas",
+   "feeBurnedNative": 1000000000,
+   "feePaidNative": 10000000000,
+   "found": true,
+   "gasPrice": 1000,
+   "gasUsed": 10000000,
+   "logs": [],
+   "mainHeight": 108,
+   "minerFeeNative": 9000000000,
+   "op": "CALL",
+   "returnData": "0x",
+   "sender": "0xa1b974d88a2994c62603a946b135a67ce24aef53",
+   "success": false,
+   "txHash": "0x0000000000000000056fcd21bb5d9ac8f2afcc38e06ccd99b5e3a2904cfdb56c",
+   "valueNative": 0
+  },
+  "batch-oog-burst-node2": {
+   "blockHash": "0x00000000000000008cbb08074da07a70562c96f83a084a9d288af23fedb979e4",
+   "contract": "0x9f078c46de8f06e3ee194edbd78c10d0f651500a",
+   "contractAddress": "FVsUwehMfAnGLpTCbrRu96Lk7BactiHvd",
+   "error": "out of gas",
+   "feeBurnedNative": 1000000000,
+   "feePaidNative": 10000000000,
+   "found": true,
+   "gasPrice": 1000,
+   "gasUsed": 10000000,
+   "logs": [],
+   "mainHeight": 108,
+   "minerFeeNative": 9000000000,
+   "op": "CALL",
+   "returnData": "0x",
+   "sender": "0xa4cafaeedd278d2053f09cdc75159f3aca35eb11",
+   "success": false,
+   "txHash": "0x00000000000000002c6aaf596a2d44d9adc7195006d8a28d30d8c9e507055459",
+   "valueNative": 0
+  }
+ },
+ "txHashes": {
+  "batch-oog-burst-node1": "0x0000000000000000056fcd21bb5d9ac8f2afcc38e06ccd99b5e3a2904cfdb56c",
+  "batch-oog-burst-node2": "0x00000000000000002c6aaf596a2d44d9adc7195006d8a28d30d8c9e507055459"
+ }
+}

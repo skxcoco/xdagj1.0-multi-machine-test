@@ -1,0 +1,105 @@
+[INFO] RandomXNative: Native methods registration attempted for 'randomx'.
+[INFO] RandomXUtils: Native recommended flags value: 106
+[INFO] RandomXUtils: Parsed native flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+[INFO] RandomXUtils: Final recommended flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+Dec 27, 2026 3:04:10 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+telnetd is running on 127.0.0.1:6011
+Dec 27, 2026 3:04:10 AM org.jline.builtins.telnet.PortListener run
+INFO: Listening to Port 6,011 with a connectivity queue size of 10.
+Dec 27, 2026 3:13:53 AM org.jline.builtins.telnet.ConnectionManager makeConnection
+INFO: connection #1 made.
+Dec 27, 2026 3:13:54 AM org.jline.utils.Log logr
+WARNING: Unable to retrieve infocmp for type default
+java.io.IOException: Unable to retrieve infocmp for default
+	at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:603)
+	at org.jline.terminal.impl.AbstractTerminal.parseInfoCmp(AbstractTerminal.java:240)
+	at org.jline.terminal.impl.PosixPtyTerminal.<init>(PosixPtyTerminal.java:108)
+	at org.jline.terminal.impl.jni.JniTerminalProvider.newTerminal(JniTerminalProvider.java:165)
+	at org.jline.terminal.TerminalBuilder.doBuild(TerminalBuilder.java:693)
+	at org.jline.terminal.TerminalBuilder.build(TerminalBuilder.java:568)
+	at org.jline.builtins.telnet.Telnet$1$1.doRun(Telnet.java:146)
+	at org.jline.builtins.telnet.Connection.run(Connection.java:113)
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp -x default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:611)
+		... 7 more
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:624)
+		... 7 more
+
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:297)
+	at org.jline.builtins.telnet.TelnetIO.rawread(TelnetIO.java:515)
+	at org.jline.builtins.telnet.TelnetIO.read(TelnetIO.java:456)
+	at org.jline.builtins.telnet.Telnet$1$1$1.read(Telnet.java:114)
+	at org.jline.terminal.impl.PosixPtyTerminal.pumpIn(PosixPtyTerminal.java:230)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Dec 27, 2026 3:14:33 AM org.jline.builtins.telnet.ConnectionManager makeConnection
+INFO: connection #2 made.
+Dec 27, 2026 3:14:34 AM org.jline.utils.Log logr
+WARNING: Unable to retrieve infocmp for type default
+java.io.IOException: Unable to retrieve infocmp for default
+	at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:603)
+	at org.jline.terminal.impl.AbstractTerminal.parseInfoCmp(AbstractTerminal.java:240)
+	at org.jline.terminal.impl.PosixPtyTerminal.<init>(PosixPtyTerminal.java:108)
+	at org.jline.terminal.impl.jni.JniTerminalProvider.newTerminal(JniTerminalProvider.java:165)
+	at org.jline.terminal.TerminalBuilder.doBuild(TerminalBuilder.java:693)
+	at org.jline.terminal.TerminalBuilder.build(TerminalBuilder.java:568)
+	at org.jline.builtins.telnet.Telnet$1$1.doRun(Telnet.java:146)
+	at org.jline.builtins.telnet.Connection.run(Connection.java:113)
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp -x default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:611)
+		... 7 more
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:624)
+		... 7 more
+
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:297)
+	at org.jline.builtins.telnet.TelnetIO.rawread(TelnetIO.java:515)
+	at org.jline.builtins.telnet.TelnetIO.read(TelnetIO.java:456)
+	at org.jline.builtins.telnet.Telnet$1$1$1.read(Telnet.java:114)
+	at org.jline.terminal.impl.PosixPtyTerminal.pumpIn(PosixPtyTerminal.java:230)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Dec 27, 2026 3:41:50 AM org.jline.builtins.telnet.ConnectionManager makeConnection
+INFO: connection #3 made.
+Dec 27, 2026 3:41:51 AM org.jline.utils.Log logr
+WARNING: Unable to retrieve infocmp for type default
+java.io.IOException: Unable to retrieve infocmp for default
+	at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:603)
+	at org.jline.terminal.impl.AbstractTerminal.parseInfoCmp(AbstractTerminal.java:240)
+	at org.jline.terminal.impl.PosixPtyTerminal.<init>(PosixPtyTerminal.java:108)
+	at org.jline.terminal.impl.jni.JniTerminalProvider.newTerminal(JniTerminalProvider.java:165)
+	at org.jline.terminal.TerminalBuilder.doBuild(TerminalBuilder.java:693)
+	at org.jline.terminal.TerminalBuilder.build(TerminalBuilder.java:568)
+	at org.jline.builtins.telnet.Telnet$1$1.doRun(Telnet.java:146)
+	at org.jline.builtins.telnet.Connection.run(Connection.java:113)
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp -x default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:611)
+		... 7 more
+	Suppressed: java.io.IOException: Command '/usr/bin/infocmp default' failed with exit code 1 and output 'infocmp: error: no match in terminfo database for terminal type "default"
+'
+		at org.jline.utils.InfoCmp.getInfoCmp(InfoCmp.java:624)
+		... 7 more
+
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:297)
+	at org.jline.builtins.telnet.TelnetIO.rawread(TelnetIO.java:515)
+	at org.jline.builtins.telnet.TelnetIO.read(TelnetIO.java:456)
+	at org.jline.builtins.telnet.Telnet$1$1$1.read(Telnet.java:114)
+	at org.jline.terminal.impl.PosixPtyTerminal.pumpIn(PosixPtyTerminal.java:230)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[INFO] RandomXNative: Native methods registration attempted for 'randomx'.
+[INFO] RandomXUtils: Native recommended flags value: 106
+[INFO] RandomXUtils: Parsed native flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+[INFO] RandomXUtils: Final recommended flags set: DEFAULT, HARD_AES, JIT, ARGON2_SSSE3, ARGON2_AVX2, ARGON2
+Dec 27, 2026 4:18:12 AM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+telnetd is running on 127.0.0.1:6011
+Dec 27, 2026 4:18:12 AM org.jline.builtins.telnet.PortListener run
+INFO: Listening to Port 6,011 with a connectivity queue size of 10.

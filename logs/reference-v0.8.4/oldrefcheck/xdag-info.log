@@ -1,0 +1,146 @@
+2026-12-27 | 04:48:05.027 [main] [INFO] [io.xdag.config.AbstractConfig:242] -- Pool whitelist [127.0.0.1]. Any IP allowed? false
+2026-12-27 | 04:48:05.365 [main] [INFO] [io.xdag.crypto.core.CryptoProvider:268] -- Using platform's strong SecureRandom implementation.
+2026-12-27 | 04:48:05.365 [main] [INFO] [io.xdag.crypto.core.CryptoProvider:111] -- CryptoProvider initialized.
+2026-12-27 | 04:48:05.493 [main] [INFO] [io.xdag.Kernel:145] -- Block Store init.
+2026-12-27 | 04:48:05.565 [main] [INFO] [io.xdag.db.rocksdb.OrphanBlockStoreImpl:119] -- OrphanBlockStore memory queues rebuilt from DB: 0 link, 0 mtx, 0 accounts, 0 vipTxMap
+2026-12-27 | 04:48:05.571 [main] [INFO] [io.xdag.crypto.randomx.RandomXLibraryLoader:215] -- Determined resource path: native/librandomx_linux_x86_64.so (OS: linux, Arch: amd64 -> x86_64)
+2026-12-27 | 04:48:05.573 [main] [INFO] [io.xdag.crypto.randomx.RandomXLibraryLoader:167] -- Native library extracted to and loaded from: /tmp/librandomx-4036873036264231041.so (resource: native/librandomx_linux_x86_64.so)
+2026-12-27 | 04:48:05.574 [main] [INFO] [io.xdag.crypto.randomx.RandomXLibraryLoader:78] -- Set jna.library.path to include: /tmp
+2026-12-27 | 04:48:05.574 [main] [INFO] [io.xdag.crypto.randomx.RandomXLibraryLoader:84] -- RandomX native library loaded successfully via RandomXLibraryLoader from: /tmp/librandomx-4036873036264231041.so
+2026-12-27 | 04:48:05.726 [main] [INFO] [io.xdag.pool.WebSocketServer:69] -- Pool WebSocket enabled
+2026-12-27 | 04:48:05.728 [multiThreadIoEventLoopGroup-4-1] [INFO] [io.xdag.pool.WebSocketServer:78] -- Pool WebSocket server started successfully
+2026-12-27 | 04:48:05.730 [main] [INFO] [io.xdag.rpc.server.core.JsonRpcServer:116] -- ---------HTTP Host:127.0.0.1, HTTP Port:10103
+2026-12-27 | 04:48:05.735 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210] REGISTERED
+2026-12-27 | 04:48:05.736 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210] BIND: /127.0.0.1:10103
+2026-12-27 | 04:48:05.736 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] ACTIVE
+2026-12-27 | 04:48:05.736 [main] [INFO] [io.xdag.rpc.api.impl.XdagApiImpl:112] -- JSON-RPC server started on 127.0.0.1:10103 (SSL: false)
+2026-12-27 | 04:48:30.379 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x1fcac729, L:/127.0.0.1:10103 - R:/127.0.0.1:33780]
+2026-12-27 | 04:48:30.379 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:30.496 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x5c20c06a, L:/127.0.0.1:10103 - R:/127.0.0.1:33794]
+2026-12-27 | 04:48:30.497 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.151 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xa220b08b, L:/127.0.0.1:10103 - R:/127.0.0.1:33798]
+2026-12-27 | 04:48:35.152 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.156 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x946906da, L:/127.0.0.1:10103 - R:/127.0.0.1:33806]
+2026-12-27 | 04:48:35.156 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.159 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x46943f29, L:/127.0.0.1:10103 - R:/127.0.0.1:33808]
+2026-12-27 | 04:48:35.159 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.161 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x6a513f6b, L:/127.0.0.1:10103 - R:/127.0.0.1:33812]
+2026-12-27 | 04:48:35.161 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.164 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x42a83508, L:/127.0.0.1:10103 - R:/127.0.0.1:33818]
+2026-12-27 | 04:48:35.165 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.167 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xc8712592, L:/127.0.0.1:10103 - R:/127.0.0.1:33822]
+2026-12-27 | 04:48:35.167 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.168 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x67eb90d8, L:/127.0.0.1:10103 - R:/127.0.0.1:33838]
+2026-12-27 | 04:48:35.169 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.178 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xd949a20d, L:/127.0.0.1:10103 - R:/127.0.0.1:33852]
+2026-12-27 | 04:48:35.178 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.180 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x4afcbcf3, L:/127.0.0.1:10103 - R:/127.0.0.1:33858]
+2026-12-27 | 04:48:35.181 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.183 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x6c375522, L:/127.0.0.1:10103 - R:/127.0.0.1:33868]
+2026-12-27 | 04:48:35.183 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.185 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x4ec4e126, L:/127.0.0.1:10103 - R:/127.0.0.1:33878]
+2026-12-27 | 04:48:35.185 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.187 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x244e6e76, L:/127.0.0.1:10103 - R:/127.0.0.1:33884]
+2026-12-27 | 04:48:35.187 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.189 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x07c9b735, L:/127.0.0.1:10103 - R:/127.0.0.1:33900]
+2026-12-27 | 04:48:35.189 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.192 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x5680f870, L:/127.0.0.1:10103 - R:/127.0.0.1:33912]
+2026-12-27 | 04:48:35.192 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.194 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x13cd91aa, L:/127.0.0.1:10103 - R:/127.0.0.1:33928]
+2026-12-27 | 04:48:35.194 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.196 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xa90a2cdf, L:/127.0.0.1:10103 - R:/127.0.0.1:33940]
+2026-12-27 | 04:48:35.196 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.199 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xbcb1e59a, L:/127.0.0.1:10103 - R:/127.0.0.1:33956]
+2026-12-27 | 04:48:35.199 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.202 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xa396f195, L:/127.0.0.1:10103 - R:/127.0.0.1:33964]
+2026-12-27 | 04:48:35.202 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.204 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x39b8c6f6, L:/127.0.0.1:10103 - R:/127.0.0.1:33976]
+2026-12-27 | 04:48:35.204 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.206 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x55b4b577, L:/127.0.0.1:10103 - R:/127.0.0.1:33986]
+2026-12-27 | 04:48:35.206 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.208 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xf2ef1bab, L:/127.0.0.1:10103 - R:/127.0.0.1:33996]
+2026-12-27 | 04:48:35.208 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.210 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xcf4a1455, L:/127.0.0.1:10103 - R:/127.0.0.1:34004]
+2026-12-27 | 04:48:35.210 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.213 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x47dd7f2b, L:/127.0.0.1:10103 - R:/127.0.0.1:34012]
+2026-12-27 | 04:48:35.213 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.215 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xb1b3db4b, L:/127.0.0.1:10103 - R:/127.0.0.1:34028]
+2026-12-27 | 04:48:35.215 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.216 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x802ca5fc, L:/127.0.0.1:10103 - R:/127.0.0.1:34034]
+2026-12-27 | 04:48:35.217 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.219 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xe509dc84, L:/127.0.0.1:10103 - R:/127.0.0.1:34048]
+2026-12-27 | 04:48:35.219 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.221 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x140e6ca1, L:/127.0.0.1:10103 - R:/127.0.0.1:34058]
+2026-12-27 | 04:48:35.221 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.223 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xf6fff17d, L:/127.0.0.1:10103 - R:/127.0.0.1:34074]
+2026-12-27 | 04:48:35.223 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.226 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x82fce7a0, L:/127.0.0.1:10103 - R:/127.0.0.1:34080]
+2026-12-27 | 04:48:35.226 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.228 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x8dbd3f5c, L:/127.0.0.1:10103 - R:/127.0.0.1:34090]
+2026-12-27 | 04:48:35.228 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.230 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xf1ea5d0b, L:/127.0.0.1:10103 - R:/127.0.0.1:34092]
+2026-12-27 | 04:48:35.230 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.232 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x00f56d15, L:/127.0.0.1:10103 - R:/127.0.0.1:34098]
+2026-12-27 | 04:48:35.232 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.234 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xbaf34d26, L:/127.0.0.1:10103 - R:/127.0.0.1:34114]
+2026-12-27 | 04:48:35.234 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.235 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x01a4fe9f, L:/127.0.0.1:10103 - R:/127.0.0.1:34124]
+2026-12-27 | 04:48:35.235 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.237 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x711b6564, L:/127.0.0.1:10103 - R:/127.0.0.1:34126]
+2026-12-27 | 04:48:35.238 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.240 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xb104c399, L:/127.0.0.1:10103 - R:/127.0.0.1:34138]
+2026-12-27 | 04:48:35.240 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.242 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xc8800951, L:/127.0.0.1:10103 - R:/127.0.0.1:34144]
+2026-12-27 | 04:48:35.242 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.244 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x73d670d0, L:/127.0.0.1:10103 - R:/127.0.0.1:34160]
+2026-12-27 | 04:48:35.244 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.245 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xdcc9b625, L:/127.0.0.1:10103 - R:/127.0.0.1:34166]
+2026-12-27 | 04:48:35.245 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.247 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x1eedfe23, L:/127.0.0.1:10103 - R:/127.0.0.1:34176]
+2026-12-27 | 04:48:35.247 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.249 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x62290f8e, L:/127.0.0.1:10103 - R:/127.0.0.1:34186]
+2026-12-27 | 04:48:35.249 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.251 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x9762c4cb, L:/127.0.0.1:10103 - R:/127.0.0.1:34192]
+2026-12-27 | 04:48:35.251 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.252 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xeba208a2, L:/127.0.0.1:10103 - R:/127.0.0.1:34206]
+2026-12-27 | 04:48:35.252 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.254 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x9252787e, L:/127.0.0.1:10103 - R:/127.0.0.1:34220]
+2026-12-27 | 04:48:35.254 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.256 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xd247ff3a, L:/127.0.0.1:10103 - R:/127.0.0.1:34230]
+2026-12-27 | 04:48:35.256 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.258 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x4cd2f126, L:/127.0.0.1:10103 - R:/127.0.0.1:34246]
+2026-12-27 | 04:48:35.258 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.260 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xbf5d8ea5, L:/127.0.0.1:10103 - R:/127.0.0.1:34256]
+2026-12-27 | 04:48:35.260 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.262 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x66a8e8d1, L:/127.0.0.1:10103 - R:/127.0.0.1:34266]
+2026-12-27 | 04:48:35.262 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.264 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x6a2cd7aa, L:/127.0.0.1:10103 - R:/127.0.0.1:34282]
+2026-12-27 | 04:48:35.265 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.266 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x58a873c8, L:/127.0.0.1:10103 - R:/127.0.0.1:34284]
+2026-12-27 | 04:48:35.266 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.268 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xf236cf62, L:/127.0.0.1:10103 - R:/127.0.0.1:34300]
+2026-12-27 | 04:48:35.268 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.270 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x9d0c0fc0, L:/127.0.0.1:10103 - R:/127.0.0.1:34308]
+2026-12-27 | 04:48:35.270 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.272 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x3dc3df78, L:/127.0.0.1:10103 - R:/127.0.0.1:34320]
+2026-12-27 | 04:48:35.272 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.273 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x44e9c58f, L:/127.0.0.1:10103 - R:/127.0.0.1:34326]
+2026-12-27 | 04:48:35.274 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.275 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xa41b4094, L:/127.0.0.1:10103 - R:/127.0.0.1:34328]
+2026-12-27 | 04:48:35.275 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.277 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x3303803a, L:/127.0.0.1:10103 - R:/127.0.0.1:34332]
+2026-12-27 | 04:48:35.277 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.279 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xa06429f6, L:/127.0.0.1:10103 - R:/127.0.0.1:34348]
+2026-12-27 | 04:48:35.279 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.281 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0x626c6ed1, L:/127.0.0.1:10103 - R:/127.0.0.1:34352]
+2026-12-27 | 04:48:35.281 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.283 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xfbb7c5f7, L:/127.0.0.1:10103 - R:/127.0.0.1:34360]
+2026-12-27 | 04:48:35.283 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:35.285 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ: [id: 0xf2f9964a, L:/127.0.0.1:10103 - R:/127.0.0.1:34374]
+2026-12-27 | 04:48:35.285 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] READ COMPLETE
+2026-12-27 | 04:48:39.569 [shutdown-hook] [INFO] [io.xdag.Launcher:98] -- Shutting down kernel
+2026-12-27 | 04:48:39.570 [shutdown-hook] [INFO] [io.xdag.rpc.api.impl.XdagApiImpl:130] -- JSON-RPC server stopped
+2026-12-27 | 04:48:39.570 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] CLOSE
+2026-12-27 | 04:48:39.570 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] INACTIVE
+2026-12-27 | 04:48:39.571 [multiThreadIoEventLoopGroup-6-1] [INFO] [io.netty.handler.logging.LoggingHandler:148] -- [id: 0xdf793210, L:/127.0.0.1:10103] UNREGISTERED
+2026-12-27 | 04:48:45.822 [shutdown-hook] [INFO] [io.xdag.pool.WebSocketServer:101] -- Pool WebSocket server stopped successfully.

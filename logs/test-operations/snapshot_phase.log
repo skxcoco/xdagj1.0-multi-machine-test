@@ -1,0 +1,28 @@
+2026-12-27T04:59:32.898695 starting snapshot phase at {'node1': 82, 'node2': 82}
+2026-12-27T04:59:40.009709 
+2026-12-27T04:59:43.092804 make snapshot output: make snapshot start
+convertXAmount = false
+make snapshot done
+time?188ms
+snapshot height: 82
+xrc last applied height: 82
+next start frame: 1acc27e0000
+
+2026-12-27T04:59:43.092917 snapshot height 82 next frame 1acc27e0000
+2026-12-27T04:59:54.281439 11874
+
+2026-12-27T05:00:03.034709 
+2026-12-27T05:00:05.286596 
+2026-12-27T05:00:09.643273 
+2026-12-27T05:00:09.884149 extract snapshot rc 0 
+2026-12-27T05:00:09.884283 starting node3 with boot args cd ~/xrc-mn/node3 && XDAGJ_WALLET_PASSWORD=xrctestpass ./start.sh --enablesnapshot true 82 1acc27e0000
+2026-12-27T05:00:12.320186 13955
+
+2026-12-27T05:00:12.396592 node3 after boot 82
+2026-12-27T05:02:24.553215 node3 advanced to 85
+2026-12-27T05:02:32.461486 
+2026-12-27T05:02:40.741535 14413
+
+2026-12-27T05:02:40.820640 node3 after normal restart 85
+2026-12-27T05:02:41.548397 final heights {'node1': 85, 'node2': 85, 'node3': 85}
+2026-12-27T05:02:41.578776 snapshot phase complete 85

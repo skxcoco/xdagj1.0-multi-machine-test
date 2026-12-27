@@ -1,10 +1,9 @@
 # XDAGJ v1.0.0 (XRC) Multi-Machine Test Evidence
 
-
-This repository collects the test reports, logs, configurations, harness and raw evidence for the
+This repository collects the test report, logs, configurations, harness and raw evidence for the
 three-machine validation of **XDAGJ v1.0.0 with XRC smart contracts**.
 
-- **Reports:** [English](XRC_MultiMachine_Test_Report_v1.0.0.md) | [中文](XRC_MultiMachine_Test_Report_v1.0.0_zh.md)
+- **Report:** [English](XRC_MultiMachine_Test_Report_v1.0.0.md)
 - **Distribution package:** `xdagj-1.0.0-distribution.zip` (release asset)
 - **Tested commit:** `c5a7587227dd1bd96670e7da7d95b36bd020d5a2` (branch `fix/xrc-multinode-recovery`)
 
@@ -42,7 +41,7 @@ three-machine validation of **XDAGJ v1.0.0 with XRC smart contracts**.
   height 120. The fork-A receipt was absent on all nodes; the fork-B receipt was present on all nodes.
 - **Build/tests.** `mvn -o test`: 715 tests, 0 failures, 0 errors, 0 skipped.
 
-Key hashes are listed in Appendix B of the reports.
+Key hashes are listed in Appendix B of the report.
 
 ## Repository layout
 
@@ -55,7 +54,7 @@ Key hashes are listed in Appendix B of the reports.
 ├── configs/                             node, fork-B and v0.8.4 reference configurations
 ├── harness/                             test harness and node control scripts as run
 ├── checksums/                           SHA-256 checksum for the release artifact
-└── SHA256SUMS                           checksums for the distribution package and both reports
+└── SHA256SUMS                           checksums for the distribution package and the report
 ```
 
 See [logs/README.md](logs/README.md), [evidence/README.md](evidence/README.md),
@@ -71,7 +70,7 @@ The distribution package is provided as a release asset:
 
 The package contains the executable jar built from the tested commit and used in the three-node run. The
 SHA-256 value is also recorded in [`checksums/release-artifacts.sha256`](checksums/release-artifacts.sha256);
-the local `SHA256SUMS` covers the package and both reports.
+the local `SHA256SUMS` covers the package and the report.
 
 ## Reproducing
 
@@ -83,5 +82,4 @@ mvn -o test
 ```
 
 [report](XRC_MultiMachine_Test_Report_v1.0.0.md#9-reproduction-notes)
-
 
